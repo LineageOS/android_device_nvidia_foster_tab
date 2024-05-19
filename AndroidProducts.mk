@@ -20,8 +20,3 @@ PRODUCT_MAKEFILES := \
 
 COMMON_LUNCH_CHOICES := \
     full_foster_tab-eng \
-    full_foster_tab-user \
-    full_foster_tab-userdebug \
-    lineage_foster_tab-eng \
-    lineage_foster_tab-user \
-    lineage_foster_tab-userdebug
